@@ -232,37 +232,37 @@ alias cheatsheet as well.
 So far, AnimeAPI has indexed data from 22 databases, with details as follows:
 
 <!-- updated -->
-Last updated: 18 November 2026 13:49:08 UTC
+Last updated: 25 November 2026 15:27:29 UTC
 <!-- /updated -->
 
 <!-- counters -->
 | Platform           |     Count |
 | :----------------- | --------: |
-| aniDB              |     14652 |
-| AniList            |     22607 |
-| Anime News Network |     12413 |
+| aniDB              |     14654 |
+| AniList            |     22618 |
+| Anime News Network |     12420 |
 | Anime-Planet       |     26657 |
 | aniSearch          |     21129 |
-| Annict             |     13090 |
-| Hikka              |     30059 |
+| Annict             |     13109 |
+| Hikka              |     30062 |
 | IMDb               |      6342 |
 | Kaize              |     24761 |
-| Kitsu              |     22223 |
+| Kitsu              |     22233 |
 | Letterboxd         |      1264 |
 | LiveChart          |     12399 |
-| MyAnimeList        |     30821 |
+| MyAnimeList        |     30834 |
 | Nautiljon          |      9273 |
 | Notify.moe         |     16774 |
 | Otak Otaku         |      3140 |
-| Shikimori          |     30821 |
-| Shoboi/Syobocal    |      6299 |
+| Shikimori          |     30834 |
+| Shoboi/Syobocal    |      6306 |
 | Silver Yasha       |      5455 |
 | SIMKL              |     14509 |
 | The Movie Database |      8446 |
 | The TVDB           |      5318 |
 | Trakt              |      7308 |
 |                    |           |
-| **Total**          | **40816** |
+| **Total**          | **40835** |
 <!-- /counters -->
 
 ## Usage
@@ -355,8 +355,8 @@ GET /status
 {
   "mainrepo": "https://github.com/nattadasu/animeApi/tree/v3",
   "updated": {
-    "timestamp": 1795009748,
-    "iso": "2026-11-18T13:49:08.669513+00:00"
+    "timestamp": 1795620449,
+    "iso": "2026-11-25T15:27:29.198088+00:00"
   },
   "contributors": [
     "nattadasu",
@@ -381,30 +381,30 @@ GET /status
   "license": "MIT AND ODbL-1.0 AND DbCL-1.0 AND CC0-1.0",
   "website": "https://animeapi.my.id",
   "counts": {
-    "anidb": 14652,
-    "anilist": 22607,
-    "animenewsnetwork": 12413,
+    "anidb": 14654,
+    "anilist": 22618,
+    "animenewsnetwork": 12420,
     "animeplanet": 26657,
     "anisearch": 21129,
-    "annict": 13090,
-    "hikka": 30059,
+    "annict": 13109,
+    "hikka": 30062,
     "imdb": 6342,
     "kaize": 24761,
-    "kitsu": 22223,
+    "kitsu": 22233,
     "letterboxd": 1264,
     "livechart": 12399,
-    "myanimelist": 30821,
+    "myanimelist": 30834,
     "nautiljon": 9273,
     "notify": 16774,
     "otakotaku": 3140,
-    "shikimori": 30821,
-    "shoboi": 6299,
+    "shikimori": 30834,
+    "shoboi": 6306,
     "silveryasha": 5455,
     "simkl": 14509,
     "themoviedb": 8446,
     "thetvdb": 5318,
     "trakt": 7308,
-    "total": 40816
+    "total": 40835
   },
   "endpoints": {
     "$comment": "The endpoints are stated in Python regex format. Platform aliases supported for direct lookup for platform specific endpoints (see ?P<alias> in regex).",
@@ -484,7 +484,7 @@ GET /updated
 
 <!-- updated-txt -->
 ```txt
-Updated on 11/18/2026 13:49:08 UTC
+Updated on 11/25/2026 15:27:29 UTC
 ```
 <!-- /updated-txt -->
 
