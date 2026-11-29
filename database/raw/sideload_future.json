@@ -641,6 +641,27 @@
   },
   {
     "sources": [
+      "https://anilist.co/anime/217244",
+      "https://kitsu.app/anime/51044",
+      "https://laftel.net/item/45040",
+      "https://myanimelist.net/anime/64866",
+      "https://shikimori.one/animes/64866"
+    ],
+    "title": "Chinhage Jinaeja",
+    "type": "TV",
+    "status": "FINISHED",
+    "animeSeason": {
+      "season": "SPRING",
+      "year": 2026
+    },
+    "synonyms": [
+      "Let's Get Along",
+      "\uce5c\ud558\uac8c \uc9c0\ub0b4\uc790"
+    ],
+    "releaseDate": "2026-05-01"
+  },
+  {
+    "sources": [
       "https://anilist.co/anime/209873"
     ],
     "title": "Hamehara",
@@ -671,6 +692,30 @@
       "\u9727\u4e2d\u30ce\u5854"
     ],
     "releaseDate": "2026-05-29"
+  },
+  {
+    "sources": [
+      "https://anidb.net/anime/20262",
+      "https://anilist.co/anime/217391",
+      "https://en.wikipedia.org/wiki/Reverse:_1999#Anime",
+      "https://myanimelist.net/anime/64724",
+      "https://shikimori.io/animes/64724-1999-shenmi-xue-duice-bu/watch",
+      "https://shikimori.one/animes/64724"
+    ],
+    "title": "1999! Shenmi Xue Duice Bu",
+    "type": "TV",
+    "status": "FINISHED",
+    "animeSeason": {
+      "season": "SUMMER",
+      "year": 2026
+    },
+    "synonyms": [
+      "1999! Arcane Incident Department",
+      "1999! Occult Countermeasures Department",
+      "1999! \u041e\u0442\u0434\u0435\u043b \u043c\u0438\u0441\u0442\u0438\u0447\u0435\u0441\u043a\u0438\u0445 \u043f\u0440\u043e\u0438\u0441\u0448\u0435\u0441\u0442\u0432\u0438\u0439",
+      "1999\uff01\u795e\u79d8\u5b66\u5bf9\u7b56\u90e8"
+    ],
+    "releaseDate": "2026-09-12"
   },
   {
     "sources": [
@@ -709,6 +754,30 @@
       "\u30c1\u30fc\u30c8\u30a2\u30a4\u30c6\u30e0\u7ba1\u7406\u5c40\u306e\u304a\u4ed5\u4e8bEX \u6563\u3005\u30e4\u30e9\u308c\u305f\u5f8c\u3060\u3057\u3001\u3069\u3046\u305b\u5168\u90e8\u5fd8\u308c\u308b\u304b\u3089\u3001\u88ab\u5bb3\u8005\u3064\u307e\u307f\u98df\u3044\u3057\u3066\u3082\u3044\u3044\u3088\u306d"
     ],
     "releaseDate": "2026-07-03"
+  },
+  {
+    "sources": [
+      "https://anidb.net/anime/20257",
+      "https://anilist.co/anime/214829",
+      "https://myanimelist.net/anime/64754",
+      "https://shikimori.one/animes/64754",
+      "https://v.youku.com/v_show/id_XNjU0NTk5Njg2NA==.html"
+    ],
+    "title": "Di Ling Ai: Shui Xin Chan",
+    "type": "TV",
+    "status": "ONGOING",
+    "animeSeason": {
+      "season": "SUMMER",
+      "year": 2026
+    },
+    "synonyms": [
+      "Di Ling Ai 2nd Season",
+      "Divine Love 2nd Season",
+      "\u7f14\u7075\u7231\u4e4b\u9ed8\u6c34\u73b2\u73d12",
+      "\u7f14\u7075\u7231\u4e4b\u9ed8\u6c34\u73b2\u73d1\u7b2c\u4e8c\u5b63",
+      "\u7f14\u7075\u7231\u6c34\u5fc3\u7f20"
+    ],
+    "releaseDate": "2026-08-07"
   },
   {
     "sources": [
@@ -934,6 +1003,23 @@
   },
   {
     "sources": [
+      "https://anilist.co/anime/217026",
+      "https://myanimelist.net/anime/64779"
+    ],
+    "title": "Ra-On-ui Namja",
+    "type": "OVA",
+    "status": "FINISHED",
+    "animeSeason": {
+      "season": "SUMMER",
+      "year": 2026
+    },
+    "synonyms": [
+      "Seeing Double",
+      "\ub77c\uc628\uc758 \ub0a8\uc790"
+    ]
+  },
+  {
+    "sources": [
       "https://anilist.co/anime/213908",
       "https://myanimelist.net/anime/64580",
       "https://shikimori.one/animes/64580",
@@ -953,6 +1039,23 @@
   },
   {
     "sources": [
+      "https://anilist.co/anime/213958"
+    ],
+    "title": "Sarangui Heartsping: Goraeboseok-ui Jeonseol",
+    "type": "MOVIE",
+    "status": "FINISHED",
+    "animeSeason": {
+      "season": "SUMMER",
+      "year": 2026
+    },
+    "synonyms": [
+      "Teenieping: Legend of the Whale Heartstone",
+      "\uc0ac\ub791\uc758 \ud558\uce04\ud551: \uace0\ub798\ubcf4\uc11d\uc758 \uc804\uc124"
+    ],
+    "releaseDate": "2026-08-05"
+  },
+  {
+    "sources": [
       "https://anilist.co/anime/214070"
     ],
     "title": "Sazin no Nakade",
@@ -967,6 +1070,48 @@
       "\u7802\u5875\u30ce\u4e2d\u30c7"
     ],
     "releaseDate": "2026-07-19"
+  },
+  {
+    "sources": [
+      "https://anilist.co/anime/220079"
+    ],
+    "title": "Shixiong A Shixiong Final",
+    "type": "ONA",
+    "status": "FINISHED",
+    "animeSeason": {
+      "season": "SUMMER",
+      "year": 2026
+    },
+    "synonyms": [
+      "My Senior Brother Is Too Steady Final Season",
+      "Shixiong A Shixion 5",
+      "\u5e08\u5144\u554a\u5e08\u5144 \u6700\u7ec8\u5b63"
+    ],
+    "releaseDate": "2026-06-04"
+  },
+  {
+    "sources": [
+      "https://anidb.net/anime/20233",
+      "https://anilist.co/anime/215526",
+      "https://myanimelist.net/anime/64710",
+      "https://shikimori.io/animes/64710-taigu-shen-zun/watch",
+      "https://shikimori.one/animes/64710",
+      "https://www.iq.com/album/primeval-overlord-2026-1bo3wrlpnxt",
+      "https://www.world-art.ru/cinema/cinema.php?id=131540"
+    ],
+    "title": "Taigu Shen Zun",
+    "type": "TV",
+    "status": "ONGOING",
+    "animeSeason": {
+      "season": "SUMMER",
+      "year": 2026
+    },
+    "synonyms": [
+      "Primeval Overlord",
+      "Primordial God",
+      "\u592a\u53e4\u795e\u5c0a"
+    ],
+    "releaseDate": "2026-07-30"
   },
   {
     "sources": [
@@ -1020,6 +1165,23 @@
       "\u5f9e\u5f8c\u9762\u4f86\u7684\u795e\u5a01\u5148\u751f"
     ],
     "releaseDate": "2026-07-03T16:30:00.000000000Z"
+  },
+  {
+    "sources": [
+      "https://anilist.co/anime/219969"
+    ],
+    "title": "Wollum Jogyonim Special Episode",
+    "type": "ONA",
+    "status": "FINISHED",
+    "animeSeason": {
+      "season": "SUMMER",
+      "year": 2026
+    },
+    "synonyms": [
+      "One-Room TA Special Episode",
+      "\u30ef\u30f3\u30eb\u30fc\u30e0TA\u3055\u3093",
+      "\uc6d0\ub8f8 \uc870\uad50\ub2d8 \ud2b9\ubcc4 \ud68c"
+    ]
   },
   {
     "sources": [
@@ -1326,6 +1488,23 @@
   },
   {
     "sources": [
+      "https://anilist.co/anime/218679"
+    ],
+    "title": "Jewel Catch! Tiniping",
+    "type": "TV",
+    "status": "ONGOING",
+    "animeSeason": {
+      "season": "FALL",
+      "year": 2026
+    },
+    "synonyms": [
+      "Jewel Catch! Teenieping",
+      "\uc96c\uc5bc\uc2a4\ud0c0 \uce90\uce58! \ud2f0\ub2c8\ud551"
+    ],
+    "releaseDate": "2026-11-18"
+  },
+  {
+    "sources": [
       "https://www.livechart.me/anime/13791"
     ],
     "title": "Jie Men Zhi Xia",
@@ -1402,6 +1581,36 @@
   },
   {
     "sources": [
+      "https://anidb.net/anime/20458",
+      "https://anilist.co/anime/219034",
+      "https://kitsu.app/anime/51154",
+      "https://myanimelist.net/anime/65141",
+      "https://shikimori.io/animes/65141-kuang-wang-2/watch",
+      "https://shikimori.one/animes/65141",
+      "https://v.qq.com/x/cover/mzc00200w9b1yx3/e410224vip6.html",
+      "https://www.world-art.ru/cinema/cinema.php?id=132065"
+    ],
+    "title": "Kuang Wang 2",
+    "type": "TV",
+    "status": "FINISHED",
+    "animeSeason": {
+      "season": "FALL",
+      "year": 2026
+    },
+    "synonyms": [
+      "Asura 2",
+      "Asura S2",
+      "Journey to the West: The Mad King 2",
+      "Kuang Wang 2nd Season",
+      "Westward: Asura 2",
+      "\u72c2\u738b \u7b2c2\u5b63",
+      "\u72c2\u738b \u7b2c\u4e8c\u5b63",
+      "\u72c2\u738b2"
+    ],
+    "releaseDate": "2026-10-22"
+  },
+  {
+    "sources": [
       "https://myanimelist.net/anime/65196",
       "https://shikimori.io/animes/65196-kyouran-reijou-nia-liston-byoujaku-reijou-ni-tensei-shita-kamigoroshi-no-bujin-no-karei-naru-musouroku-mini-anime/watch",
       "https://shikimori.one/animes/65196",
@@ -1470,7 +1679,7 @@
     ],
     "title": "Majime na Kimi ni Hamaru Karada THE ANIMATION",
     "type": "OVA",
-    "status": "UPCOMING",
+    "status": "ONGOING",
     "animeSeason": {
       "season": "FALL",
       "year": 2026
@@ -1609,7 +1818,7 @@
     ],
     "title": "Ochiru Part Tsuma - Toshishita Otoko to no Jouji ni Oboreta Hate ni...",
     "type": "OVA",
-    "status": "UPCOMING",
+    "status": "ONGOING",
     "animeSeason": {
       "season": "FALL",
       "year": 2026
@@ -1627,7 +1836,7 @@
     ],
     "title": "Oha Suta Dai Go Gakuen",
     "type": "TV",
-    "status": "UPCOMING",
+    "status": "ONGOING",
     "animeSeason": {
       "season": "FALL",
       "year": 2026
@@ -1689,7 +1898,7 @@
     ],
     "title": "Otonari no Nie",
     "type": "OVA",
-    "status": "UPCOMING",
+    "status": "ONGOING",
     "animeSeason": {
       "season": "FALL",
       "year": 2026
@@ -1821,9 +2030,26 @@
     "synonyms": [
       "All Saints Street Special: The Secret of the Old Castle",
       "\u4e07\u5723\u8857 \u53e4\u5821\u7684\u79d8\u5bc6",
-      "\u4e07\u5723\u8857\u7279\u522b\u7bc7"
+      "\u4e07\u5723\u8857\u7279\u522b\u7bc7",
+      "\u4e07\u5723\u8857\u7279\u522b\u7bc7 \u53e4\u5821\u7684\u79d8\u5bc6"
     ],
     "releaseDate": "2026-10-31T02:00:00.000000000Z"
+  },
+  {
+    "sources": [
+      "https://anilist.co/anime/217628"
+    ],
+    "title": "Wanmei Shijie 7",
+    "type": "ONA",
+    "status": "ONGOING",
+    "animeSeason": {
+      "season": "FALL",
+      "year": 2026
+    },
+    "synonyms": [
+      "\u5b8c\u7f8e\u4e16\u754c \u7b2c\u4e03\u5b63"
+    ],
+    "releaseDate": "2026-09-18"
   },
   {
     "sources": [
@@ -2032,24 +2258,17 @@
   },
   {
     "sources": [
-      "https://anilist.co/anime/217244",
-      "https://kitsu.app/anime/51044",
-      "https://laftel.net/item/45040",
-      "https://myanimelist.net/anime/64866",
-      "https://shikimori.one/animes/64866"
+      "https://kitsu.app/anime/51242"
     ],
-    "title": "Chinhage Jinaeja",
-    "type": "TV",
-    "status": "FINISHED",
+    "title": "Cosmic Travelers: Out of Control",
+    "type": "ONA",
+    "status": "UPCOMING",
     "animeSeason": {
       "season": "TBA",
       "year": 2026
     },
-    "synonyms": [
-      "Let's Get Along",
-      "\uce5c\ud558\uac8c \uc9c0\ub0b4\uc790"
-    ],
-    "releaseDate": "2026-05-01"
+    "synonyms": [],
+    "releaseDate": "2026-02-26"
   },
   {
     "sources": [
@@ -2462,32 +2681,6 @@
       "\u7532\u9244\u57ce\u306e\u30ab\u30d0\u30cd\u30ea \u7121\u540d\u721b\u6f2b"
     ],
     "releaseDate": "2026-07-24"
-  },
-  {
-    "sources": [
-      "https://anidb.net/anime/20458",
-      "https://kitsu.app/anime/51154",
-      "https://myanimelist.net/anime/65141",
-      "https://shikimori.io/animes/65141-kuang-wang-2/watch",
-      "https://shikimori.one/animes/65141",
-      "https://v.qq.com/x/cover/mzc00200w9b1yx3/e410224vip6.html",
-      "https://www.world-art.ru/cinema/cinema.php?id=132065"
-    ],
-    "title": "Kuang Wang 2",
-    "type": "TV",
-    "status": "FINISHED",
-    "animeSeason": {
-      "season": "TBA",
-      "year": 2026
-    },
-    "synonyms": [
-      "Asura 2",
-      "Journey to the West: The Mad King 2",
-      "Kuang Wang 2nd Season",
-      "Westward: Asura 2",
-      "\u72c2\u738b \u7b2c2\u5b63"
-    ],
-    "releaseDate": "2026-10-22"
   },
   {
     "sources": [
@@ -3348,6 +3541,28 @@
   },
   {
     "sources": [
+      "https://anidb.net/anime/20568",
+      "https://anilist.co/anime/220286",
+      "https://en.wikipedia.org/wiki/FUNtasic_Pretty_Cure!",
+      "https://kitsu.app/anime/51238",
+      "https://myanimelist.net/anime/65548",
+      "https://shikimori.one/animes/65548",
+      "https://www.toei-anim.co.jp/tv/funtasic_precure"
+    ],
+    "title": "FUNtasic Precure!",
+    "type": "TV",
+    "status": "UPCOMING",
+    "animeSeason": {
+      "season": "WINTER",
+      "year": 2027
+    },
+    "synonyms": [
+      "\u30d5\u30a1\u30f3\u305f\u3058\u3063\u304f\u30d7\u30ea\u30ad\u30e5\u30a2\uff01"
+    ],
+    "releaseDate": "2027-04-30"
+  },
+  {
+    "sources": [
       "https://anidb.net/anime/20407",
       "https://anilist.co/anime/217070",
       "https://en.wikipedia.org/wiki/Though_I_Am_an_Inept_Villainess#Anime",
@@ -3428,6 +3643,7 @@
     "sources": [
       "https://anidb.net/anime/20374",
       "https://anilist.co/anime/216858",
+      "https://kitsu.app/anime/51219",
       "https://www.livechart.me/anime/13799"
     ],
     "title": "Haru to Gen ~70-sai, Hajimete no Kosodate~",
@@ -3442,6 +3658,22 @@
       "\u30cf\u30eb\u3068\u30b2\u30f3 \uff5e70\u6b73\u3001\u306f\u3058\u3081\u3066\u306e\u5b50\u80b2\u3066\uff5e"
     ],
     "releaseDate": "2027-01-01T00:00:00.000000000Z"
+  },
+  {
+    "sources": [
+      "https://anilist.co/anime/220266"
+    ],
+    "title": "Hitozuma OnaPet Yukino-san Chounaikai Onsen Ryokou Zenra Bus Guide!",
+    "type": "OVA",
+    "status": "UPCOMING",
+    "animeSeason": {
+      "season": "WINTER",
+      "year": 2027
+    },
+    "synonyms": [
+      "\u4eba\u59bb\u30aa\u30ca\u30da\u30c3\u30c8\u5e78\u4e43\u3055\u3093\u3000\u753a\u5185\u4f1a\u6e29\u6cc9\u65c5\u884c\u5168\u88f8\u30d0\u30b9\u30ac\u30a4\u30c9"
+    ],
+    "releaseDate": "2027-02-26"
   },
   {
     "sources": [
@@ -3465,6 +3697,8 @@
       "https://anidb.net/anime/20546",
       "https://anilist.co/anime/219866",
       "https://en.wikipedia.org/wiki/Living_It_Up_in_Another_World_Until_I_Get_Bored#Anime",
+      "https://isekai-douraku.aniplex.co.jp",
+      "https://kitsu.app/anime/51204",
       "https://myanimelist.net/anime/65437",
       "https://shikimori.one/animes/65437",
       "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=41015"
@@ -3480,12 +3714,14 @@
       "Living It Up in Another World Until I Get Bored",
       "\u041a\u043e\u0433\u0434\u0430 \u043d\u0430\u0441\u043a\u0443\u0447\u0430\u0442 \u0437\u0430\u0431\u0430\u0432\u044b \u0432 \u0438\u043d\u043e\u043c \u043c\u0438\u0440\u0435",
       "\u7570\u4e16\u754c\u9053\u697d\u306b\u98fd\u304d\u305f\u3089"
-    ]
+    ],
+    "releaseDate": "2027-01-31"
   },
   {
     "sources": [
       "https://anidb.net/anime/20403",
       "https://anilist.co/anime/220004",
+      "https://kitsu.app/anime/51222",
       "https://myanimelist.net/anime/64744",
       "https://www.livechart.me/anime/13757"
     ],
@@ -3504,6 +3740,7 @@
   {
     "sources": [
       "https://anilist.co/anime/219618",
+      "https://kitsu.app/anime/51218",
       "https://myanimelist.net/anime/65325"
     ],
     "title": "Karada ni Ii Otoko",
@@ -3515,9 +3752,11 @@
     },
     "synonyms": [
       "He Does a Body Good",
+      "Sweet Guy",
       "\u30ab\u30e9\u30c0\u306b\u30a4\u30a4\u7537",
       "\ubab8\uc5d0 \uc88b\uc740 \ub0a8\uc790"
-    ]
+    ],
+    "releaseDate": "2027-01-31"
   },
   {
     "sources": [
@@ -3545,6 +3784,7 @@
       "https://en.wikipedia.org/wiki/Wound_&_Bandage#Anime",
       "https://houtaidoumei.com",
       "https://ja.wikipedia.org/wiki/%E5%82%B7%E5%8F%A3%E3%81%A8%E5%8C%85%E5%B8%AF#%E3%83%86%E3%83%AC%E3%83%93%E3%82%A2%E3%83%8B%E3%83%A1",
+      "https://kitsu.app/anime/51221",
       "https://myanimelist.net/anime/64600",
       "https://shikimori.one/animes/64600",
       "https://twitter.com/houtaidoumei",
@@ -3567,6 +3807,7 @@
   {
     "sources": [
       "https://anilist.co/anime/215695",
+      "https://kitsu.app/anime/51224",
       "https://mofmofparade.bn-ent.net",
       "https://myanimelist.net/anime/64746",
       "https://shikimori.one/animes/64746",
@@ -3657,6 +3898,7 @@
     "sources": [
       "https://anidb.net/anime/20170",
       "https://anilist.co/anime/213877",
+      "https://kitsu.app/anime/51227",
       "https://myanimelist.net/anime/64555",
       "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=40276",
       "https://www.anisearch.com/anime/21839",
@@ -3678,9 +3920,73 @@
   },
   {
     "sources": [
+      "https://anilist.co/anime/220267"
+    ],
+    "title": "Nariiki Shimai",
+    "type": "OVA",
+    "status": "UPCOMING",
+    "animeSeason": {
+      "season": "WINTER",
+      "year": 2027
+    },
+    "synonyms": [
+      "\u30ca\u30ea\u30a4\u30ad\u59c9\u59b9"
+    ],
+    "releaseDate": "2027-02-26"
+  },
+  {
+    "sources": [
+      "https://anidb.net/anime/20404",
+      "https://anilist.co/anime/217011",
+      "https://en.wikipedia.org/wiki/The_Cat_and_the_Dragon#Anime",
+      "https://ja.wikipedia.org/wiki/%E7%8C%AB%E3%81%A8%E7%AB%9C#%E3%83%86%E3%83%AC%E3%83%93%E3%82%A2%E3%83%8B%E3%83%A1",
+      "https://kitsu.app/anime/51071",
+      "https://myanimelist.net/anime/65025",
+      "https://nekoryuu-pr.com",
+      "https://shikimori.one/animes/65025",
+      "https://twitter.com/NekoRyuu_PR",
+      "https://www.livechart.me/anime/13810",
+      "https://www.world-art.ru/animation/animation.php?id=13011"
+    ],
+    "title": "Neko to Ryuu 2nd Season",
+    "type": "TV",
+    "status": "UPCOMING",
+    "animeSeason": {
+      "season": "WINTER",
+      "year": 2027
+    },
+    "synonyms": [
+      "The Cat and the Dragon Season 2",
+      "\u732b\u3068\u7adc \u7b2c2\u671f"
+    ],
+    "releaseDate": "2027-01-01T00:00:00.000000000Z"
+  },
+  {
+    "sources": [
+      "https://anilist.co/anime/220346"
+    ],
+    "title": "Otaku Tomodachi to no Sex wa Saikou ni Kimochi Ii THE ANIMATION",
+    "type": "OVA",
+    "status": "UPCOMING",
+    "animeSeason": {
+      "season": "WINTER",
+      "year": 2027
+    },
+    "synonyms": [
+      "Like a Doujin: Sex with My Otaku Friend",
+      "Sex With My Otaku Friend Is Incredible",
+      "Sex with Your Otaku Friend is Mindblowing",
+      "\u30aa\u30bf\u30af\u53cb\u9054\u3068\u306e\u30bb\u30c3\u30af\u30b9\u306f\u6700\u9ad8\u306b\u6c17\u6301\u3061\u3044\u3044 THE ANIMATION"
+    ],
+    "releaseDate": "2027-01-29"
+  },
+  {
+    "sources": [
       "https://anilist.co/anime/219505",
+      "https://kitsu.app/anime/51232",
       "https://myanimelist.net/anime/65423",
       "https://shikimori.one/animes/65423",
+      "https://twitter.com/peroperoanime",
       "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=40472",
       "https://www.tv-tokyo.co.jp/anime/peroperosparkles"
     ],
@@ -3714,9 +4020,32 @@
   },
   {
     "sources": [
+      "https://anilist.co/anime/220211",
+      "https://kitsu.app/anime/51233",
+      "https://myanimelist.net/anime/65529",
+      "https://shikimori.one/animes/65529",
+      "https://www.bilibili.com/zh-Hans/bangumi/play/ss358613"
+    ],
+    "title": "San Ti Duanpian Ji: Pingxing Zhi Jing",
+    "type": "TV",
+    "status": "UPCOMING",
+    "animeSeason": {
+      "season": "WINTER",
+      "year": 2027
+    },
+    "synonyms": [
+      "The Three-Body Problem",
+      "Three Body: Parallel Realms",
+      "\u4e09\u4f53\u77ed\u7bc7\u96c6: \u5e73\u884c\u4e4b\u5883"
+    ],
+    "releaseDate": "2026-12-23"
+  },
+  {
+    "sources": [
       "https://anidb.net/anime/20209",
       "https://anilist.co/anime/214461",
       "https://en.wikipedia.org/wiki/Because_I,_the_True_Saint,_was_Banished,_that_Country_is_Done_For!#Anime",
+      "https://kitsu.app/anime/51237",
       "https://myanimelist.net/anime/64665",
       "https://shikimori.one/animes/64665",
       "https://twitter.com/shinnoseijo",
@@ -3748,6 +4077,7 @@
       "https://anilist.co/anime/217008",
       "https://en.wikipedia.org/wiki/Oishinbo#Anime",
       "https://ja.wikipedia.org/wiki/%E7%BE%8E%E5%91%B3%E3%81%97%E3%82%93%E3%81%BC#%E3%83%86%E3%83%AC%E3%83%93%E3%82%A2%E3%83%8B%E3%83%A1_(%E6%96%B0)",
+      "https://kitsu.app/anime/51235",
       "https://myanimelist.net/anime/65053",
       "https://shikimori.one/animes/65053",
       "https://shin-oishinbo-anime.com",
@@ -3831,6 +4161,7 @@
       "https://anidb.net/anime/20196",
       "https://anilist.co/anime/214055",
       "https://en.wikipedia.org/wiki/Tsugumi_Project#Anime",
+      "https://kitsu.app/anime/51208",
       "https://myanimelist.net/anime/64608",
       "https://shikimori.one/animes/64608",
       "https://toratsugumi.jp",
@@ -4263,6 +4594,29 @@
   },
   {
     "sources": [
+      "https://anilist.co/anime/219063",
+      "https://kitsu.app/anime/51216"
+    ],
+    "title": "Girls und Panzer: Motto Love Love Sakusen desu! Mini Anime",
+    "type": "OVA",
+    "status": "UPCOMING",
+    "animeSeason": {
+      "season": "TBA",
+      "year": 2027
+    },
+    "synonyms": [
+      "New Boko, desu!",
+      "Shin Iemoto, Toujou desu!",
+      "Shin Sensha, Hakken desu!",
+      "\u30ac\u30fc\u30eb\u30ba\uff06\u30d1\u30f3\u30c4\u30a1\u30fc \u3082\u3063\u3068\u3089\u3076\u3089\u3076\u4f5c\u6226\u3067\u3059\uff01 \u30df\u30cb\u30a2\u30cb\u30e1",
+      "\u30cb\u30e5\u30fc\u30dc\u30b3\u3001\u3067\u3059\uff01",
+      "\u65b0\u5bb6\u5143\u3001\u767b\u5834\u3067\u3059\uff01",
+      "\u65b0\u6226\u8eca\u3001\u767a\u898b\u3067\u3059\uff01"
+    ],
+    "releaseDate": "2027-01-27"
+  },
+  {
+    "sources": [
       "https://anilist.co/anime/214435"
     ],
     "title": "(Title to be Announced)",
@@ -4276,22 +4630,20 @@
   },
   {
     "sources": [
-      "https://en.wikipedia.org/wiki/Reverse:_1999#Anime",
-      "https://myanimelist.net/anime/64724",
-      "https://shikimori.io/animes/64724-1999-shenmi-xue-duice-bu/watch",
-      "https://shikimori.one/animes/64724"
+      "https://anilist.co/anime/220269",
+      "https://myanimelist.net/anime/65551"
     ],
-    "title": "1999! Shenmi Xue Duice Bu",
+    "title": "25-ji, Akasaka de",
     "type": "TV",
-    "status": "FINISHED",
+    "status": "UPCOMING",
     "animeSeason": {
       "season": "TBA",
       "year": null
     },
     "synonyms": [
-      "1999! \u041e\u0442\u0434\u0435\u043b \u043c\u0438\u0441\u0442\u0438\u0447\u0435\u0441\u043a\u0438\u0445 \u043f\u0440\u043e\u0438\u0441\u0448\u0435\u0441\u0442\u0432\u0438\u0439"
-    ],
-    "releaseDate": "2026-09-12"
+      "25\u6642\u3001\u8d64\u5742\u3067",
+      "At 25:00, in Akasaka"
+    ]
   },
   {
     "sources": [
@@ -4478,6 +4830,25 @@
   },
   {
     "sources": [
+      "https://anilist.co/anime/220268",
+      "https://myanimelist.net/anime/65524",
+      "https://shikimori.one/animes/65524",
+      "https://www.bilibili.tv/en/media/2455848"
+    ],
+    "title": "Baijin Gaota",
+    "type": "TV",
+    "status": "UPCOMING",
+    "animeSeason": {
+      "season": "TBA",
+      "year": null
+    },
+    "synonyms": [
+      "The Platinum Tower",
+      "\u767d\u91d1\u9ad8\u5854"
+    ]
+  },
+  {
+    "sources": [
       "https://anilist.co/anime/216175",
       "https://myanimelist.net/anime/64653",
       "https://shikimori.one/animes/64653"
@@ -4648,7 +5019,8 @@
       "https://anilist.co/anime/219346",
       "https://honto.jp/anime/chiniuetahanayome.html",
       "https://myanimelist.net/anime/65312",
-      "https://shikimori.one/animes/65312"
+      "https://shikimori.one/animes/65312",
+      "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=40797"
     ],
     "title": "Chi ni Ueta Hanayome wa Ou wo Kurau",
     "type": "TV",
@@ -4779,6 +5151,62 @@
   },
   {
     "sources": [
+      "https://myanimelist.net/anime/65526",
+      "https://shikimori.one/animes/65526",
+      "https://www.bilibili.com/zh-Hans/bangumi/play/ss358607"
+    ],
+    "title": "Da Zhao",
+    "type": "TV",
+    "status": "UPCOMING",
+    "animeSeason": {
+      "season": "TBA",
+      "year": null
+    },
+    "synonyms": []
+  },
+  {
+    "sources": [
+      "https://myanimelist.net/anime/65517",
+      "https://shikimori.one/animes/65517",
+      "https://www.iq.com/album/the-great-ruler-2023-123o36k0uo9"
+    ],
+    "title": "Da Zhuzai: Nian Fan 3",
+    "type": "TV",
+    "status": "UPCOMING",
+    "animeSeason": {
+      "season": "TBA",
+      "year": null
+    },
+    "synonyms": [
+      "Da Zhuzai (2023) 3rd Season",
+      "Da Zhuzai 3D 3rd Season",
+      "TGR",
+      "The Great Ruler 3rd Season"
+    ]
+  },
+  {
+    "sources": [
+      "https://anilist.co/anime/220224",
+      "https://myanimelist.net/anime/65518",
+      "https://shikimori.one/animes/65518",
+      "https://www.bilibili.tv/en/media/2456844"
+    ],
+    "title": "Dadao Chaotian Er",
+    "type": "TV",
+    "status": "UPCOMING",
+    "animeSeason": {
+      "season": "TBA",
+      "year": null
+    },
+    "synonyms": [
+      "Dadao Chaotian 2nd Season",
+      "One Way or Another 2",
+      "One Way or Another 2nd Season",
+      "\u5927\u9053\u671d\u5929 \u7b2c\u4e8c\u5b63"
+    ]
+  },
+  {
+    "sources": [
       "https://myanimelist.net/anime/64681",
       "https://shikimori.one/animes/64681"
     ],
@@ -4850,6 +5278,7 @@
     },
     "synonyms": [
       "Apotheosis in Nine Acts: How I End Up Saving the World",
+      "How I End Up Saving the World",
       "\u767b\u971e\u4e5d\u6cd5"
     ]
   },
@@ -4882,26 +5311,6 @@
       "\u30c7\u30a3\u30fc\u30e6\u30fc\u30aa\u30fc"
     ],
     "releaseDate": "2026-08-06T00:00:00.000000000Z"
-  },
-  {
-    "sources": [
-      "https://anidb.net/anime/20257",
-      "https://myanimelist.net/anime/64754",
-      "https://shikimori.one/animes/64754",
-      "https://v.youku.com/v_show/id_XNjU0NTk5Njg2NA==.html"
-    ],
-    "title": "Di Ling Ai: Shui Xin Chan",
-    "type": "TV",
-    "status": "ONGOING",
-    "animeSeason": {
-      "season": "TBA",
-      "year": null
-    },
-    "synonyms": [
-      "Di Ling Ai 2nd Season",
-      "\u7f14\u7075\u7231\u4e4b\u9ed8\u6c34\u73b2\u73d12",
-      "\u7f14\u7075\u7231\u4e4b\u9ed8\u6c34\u73b2\u73d1\u7b2c\u4e8c\u5b63"
-    ]
   },
   {
     "sources": [
@@ -4951,7 +5360,7 @@
     ],
     "title": "Dinoster: Gonglyongsuhodae 4th Season",
     "type": "TV",
-    "status": "ONGOING",
+    "status": "FINISHED",
     "animeSeason": {
       "season": "TBA",
       "year": null
@@ -5146,6 +5555,43 @@
       "\u30a8\u30eb\u30d5\u5148\u751f\u306e\u30c8\u30a4\u30ec\u306f\u3069\u3053\u3067\u3059\u304b\uff1f"
     ],
     "releaseDate": "2026-09-25T00:00:00.000000000Z"
+  },
+  {
+    "sources": [
+      "https://anilist.co/anime/220237"
+    ],
+    "title": "Evergreen",
+    "type": "MUSIC",
+    "status": "UPCOMING",
+    "animeSeason": {
+      "season": "TBA",
+      "year": null
+    },
+    "synonyms": [
+      "\u30a8\u30d0\u30fc\u30b0\u30ea\u30fc\u30f3"
+    ],
+    "releaseDate": "2026-11-30"
+  },
+  {
+    "sources": [
+      "https://anilist.co/anime/220210",
+      "https://myanimelist.net/anime/65527",
+      "https://shikimori.one/animes/65527",
+      "https://www.bilibili.tv/en/media/2170613"
+    ],
+    "title": "Fei Ren Zai 3rd Season Part 3",
+    "type": "TV",
+    "status": "UPCOMING",
+    "animeSeason": {
+      "season": "TBA",
+      "year": null
+    },
+    "synonyms": [
+      "Fei Ren Zai 3 Part 3",
+      "Fei Ren Zai Xuanqing Pian",
+      "Non-human 3rd Season Part 3",
+      "\u975e\u4eba\u54c9 \u7b2c\u4e09\u5b63 \u7b2c\u4e09\u90e8\u5206"
+    ]
   },
   {
     "sources": [
@@ -5557,6 +6003,28 @@
   },
   {
     "sources": [
+      "https://anilist.co/anime/220311",
+      "https://en.wikipedia.org/wiki/Killer_Shark_in_Another_World#Anime",
+      "https://ja.wikipedia.org/wiki/%E7%95%B0%E4%B8%96%E7%95%8C%E5%96%B0%E6%BB%85%E3%81%AE%E3%82%B5%E3%83%A1#%E3%83%86%E3%83%AC%E3%83%93%E3%82%A2%E3%83%8B%E3%83%A1",
+      "https://killershark.jp",
+      "https://myanimelist.net/anime/65560",
+      "https://shikimori.one/animes/65560",
+      "https://twitter.com/killersharktv"
+    ],
+    "title": "Isekai Kuimetsu no Same",
+    "type": "TV",
+    "status": "UPCOMING",
+    "animeSeason": {
+      "season": "TBA",
+      "year": null
+    },
+    "synonyms": [
+      "Killer Shark in Another World",
+      "\u7570\u4e16\u754c\u55b0\u6ec5\u306e\u30b5\u30e1"
+    ]
+  },
+  {
+    "sources": [
       "https://locusanimation.com/project/gov2025",
       "https://myanimelist.net/anime/64865",
       "https://shikimori.one/animes/64865",
@@ -5573,9 +6041,12 @@
   },
   {
     "sources": [
-      "https://anilist.co/anime/218679"
+      "https://anilist.co/anime/220181",
+      "https://myanimelist.net/anime/65523",
+      "https://shikimori.one/animes/65523",
+      "https://www.bilibili.tv/en/media/2456772"
     ],
-    "title": "Jewel Catch! Tiniping",
+    "title": "Jiang Ye Er",
     "type": "TV",
     "status": "UPCOMING",
     "animeSeason": {
@@ -5583,9 +6054,29 @@
       "year": null
     },
     "synonyms": [
-      "\uc96c\uc5bc\uc2a4\ud0c0 \uce90\uce58! \ud2f0\ub2c8\ud551"
+      "Ever Night 2",
+      "Ever Night 2nd Season",
+      "Jiang Ye 2nd Season",
+      "\u5c06\u591c \u7b2c\u4e8c\u5b63"
+    ]
+  },
+  {
+    "sources": [
+      "https://myanimelist.net/anime/65528",
+      "https://shikimori.one/animes/65528",
+      "https://www.bilibili.tv/en/media/2456385"
     ],
-    "releaseDate": "2026-11-18"
+    "title": "Jiaonang Jihua: Nizhuan",
+    "type": "TV",
+    "status": "UPCOMING",
+    "animeSeason": {
+      "season": "TBA",
+      "year": null
+    },
+    "synonyms": [
+      "Capsules 5th Season",
+      "Jiaonang Jihua 5th Season"
+    ]
   },
   {
     "sources": [
@@ -5855,6 +6346,21 @@
   },
   {
     "sources": [
+      "https://anilist.co/anime/220183"
+    ],
+    "title": "Lanxi Zhen",
+    "type": "ONA",
+    "status": "UPCOMING",
+    "animeSeason": {
+      "season": "TBA",
+      "year": null
+    },
+    "synonyms": [
+      "\u84dd\u6eaa\u9547"
+    ]
+  },
+  {
+    "sources": [
       "https://anilist.co/anime/214872"
     ],
     "title": "Liang Yao",
@@ -5948,6 +6454,28 @@
   },
   {
     "sources": [
+      "https://anilist.co/anime/220182",
+      "https://myanimelist.net/anime/65521",
+      "https://shikimori.one/animes/65521",
+      "https://www.bilibili.tv/en/media/2456081"
+    ],
+    "title": "Ling Long: Luozi Wu Hui",
+    "type": "TV",
+    "status": "UPCOMING",
+    "animeSeason": {
+      "season": "TBA",
+      "year": null
+    },
+    "synonyms": [
+      "Ling Cage 2nd Season Special",
+      "Ling Cage: No Regrets",
+      "Ling Long 2nd Season Special",
+      "\u7075\u7b3c \u7b2c\u4e8c\u5b63 \u7279\u522b\u7bc7",
+      "\u7075\u7b3c:\u843d\u5b50\u65e0\u6094"
+    ]
+  },
+  {
+    "sources": [
       "https://myanimelist.net/anime/64734",
       "https://shikimori.one/animes/64734",
       "https://www.mgtv.com/h/777800.html"
@@ -5961,6 +6489,23 @@
     },
     "synonyms": [],
     "releaseDate": "2025-10-12"
+  },
+  {
+    "sources": [
+      "https://myanimelist.net/anime/65532",
+      "https://shikimori.one/animes/65532",
+      "https://space.bilibili.com/zh-Hans/3546781189146822"
+    ],
+    "title": "Long Xin Shaonu",
+    "type": "TV",
+    "status": "UPCOMING",
+    "animeSeason": {
+      "season": "TBA",
+      "year": null
+    },
+    "synonyms": [
+      "Dragon Heart Girl: Shadow Diver"
+    ]
   },
   {
     "sources": [
@@ -5981,6 +6526,24 @@
       "The Laid-back Life in Another World of the Ex-Hero Candidate Who Turned out to be a Cheat from Level 2"
     ],
     "releaseDate": "2026-07-04T15:33:52.867133000Z"
+  },
+  {
+    "sources": [
+      "https://anilist.co/anime/220236",
+      "https://myanimelist.net/anime/65539"
+    ],
+    "title": "Mahoutsukai no Yoru (Zoku-hen)",
+    "type": "TV",
+    "status": "UPCOMING",
+    "animeSeason": {
+      "season": "TBA",
+      "year": null
+    },
+    "synonyms": [
+      "MahoYo 2",
+      "Witch on the Holy Night 2",
+      "\u9b54\u6cd5\u4f7f\u3044\u306e\u591c \u7d9a\u7de8"
+    ]
   },
   {
     "sources": [
@@ -6372,32 +6935,6 @@
       "year": null
     },
     "synonyms": []
-  },
-  {
-    "sources": [
-      "https://anidb.net/anime/20404",
-      "https://anilist.co/anime/217011",
-      "https://en.wikipedia.org/wiki/The_Cat_and_the_Dragon#Anime",
-      "https://ja.wikipedia.org/wiki/%E7%8C%AB%E3%81%A8%E7%AB%9C#%E3%83%86%E3%83%AC%E3%83%93%E3%82%A2%E3%83%8B%E3%83%A1",
-      "https://myanimelist.net/anime/65025",
-      "https://nekoryuu-pr.com",
-      "https://shikimori.one/animes/65025",
-      "https://twitter.com/NekoRyuu_PR",
-      "https://www.livechart.me/anime/13810",
-      "https://www.world-art.ru/animation/animation.php?id=13011"
-    ],
-    "title": "Neko to Ryuu 2nd Season",
-    "type": "TV",
-    "status": "UPCOMING",
-    "animeSeason": {
-      "season": "TBA",
-      "year": null
-    },
-    "synonyms": [
-      "The Cat and the Dragon Season 2",
-      "\u732b\u3068\u7adc \u7b2c2\u671f"
-    ],
-    "releaseDate": "2027-01-01T00:00:00.000000000Z"
   },
   {
     "sources": [
@@ -7084,23 +7621,6 @@
   },
   {
     "sources": [
-      "https://anilist.co/anime/213958"
-    ],
-    "title": "Sarangui Heartsping: Goraeboseok-ui Jeonseol",
-    "type": "MOVIE",
-    "status": "UPCOMING",
-    "animeSeason": {
-      "season": "TBA",
-      "year": null
-    },
-    "synonyms": [
-      "Teenieping: Legend of the Whale Heartstone",
-      "\uc0ac\ub791\uc758 \ud558\uce04\ud551: \uace0\ub798\ubcf4\uc11d\uc758 \uc804\uc124"
-    ],
-    "releaseDate": "2026-08-05"
-  },
-  {
-    "sources": [
       "https://ko.wikipedia.org/wiki/%EC%94%B0%EB%A3%A9",
       "https://myanimelist.net/anime/64579",
       "https://shikimori.one/animes/64579"
@@ -7176,6 +7696,58 @@
   },
   {
     "sources": [
+      "https://myanimelist.net/anime/65530",
+      "https://shikimori.one/animes/65530",
+      "https://www.bilibili.com/zh-Hans/bangumi/play/ss358610"
+    ],
+    "title": "Shao Song",
+    "type": "TV",
+    "status": "UPCOMING",
+    "animeSeason": {
+      "season": "TBA",
+      "year": null
+    },
+    "synonyms": []
+  },
+  {
+    "sources": [
+      "https://anilist.co/anime/220161",
+      "https://myanimelist.net/anime/65513"
+    ],
+    "title": "Shibou Yuugi de Meshi wo Kuu. (Zoku-hen)",
+    "type": "TV",
+    "status": "UPCOMING",
+    "animeSeason": {
+      "season": "TBA",
+      "year": null
+    },
+    "synonyms": [
+      "SHIBOYUGI: Playing Death Games to Put Food on the Table (Sequel)",
+      "\u6b7b\u4ea1\u904a\u622f\u3067\u98ef\u3092\u98df\u3046\u3002(\u7d9a\u7de8)"
+    ]
+  },
+  {
+    "sources": [
+      "https://myanimelist.net/anime/65516",
+      "https://shikimori.one/animes/65516",
+      "https://twitter.com/sgdlr_offical",
+      "https://www.bilibili.tv/en/media/2410703"
+    ],
+    "title": "Shiguang Dailiren III Part Two",
+    "type": "TV",
+    "status": "UPCOMING",
+    "animeSeason": {
+      "season": "TBA",
+      "year": null
+    },
+    "synonyms": [
+      "Link Click III Part Two",
+      "Shiguang Dailiren 3rd Season Part Two",
+      "\u65f6\u5149\u4ee3\u7406\u4eba \u7b2c\u4e09\u5b63 Part 2"
+    ]
+  },
+  {
+    "sources": [
       "https://d-dpictures.co.jp/planetarium/3032",
       "https://myanimelist.net/anime/65202",
       "https://shikimori.one/animes/65202"
@@ -7204,6 +7776,28 @@
       "year": null
     },
     "synonyms": []
+  },
+  {
+    "sources": [
+      "https://anilist.co/anime/220168",
+      "https://en.wikipedia.org/wiki/The_One._Later_On...",
+      "https://myanimelist.net/anime/65515",
+      "https://shikimori.one/animes/65515",
+      "https://sonomono-anime.com",
+      "https://twitter.com/sonomono_anime"
+    ],
+    "title": "Sono Mono. Nochi ni...",
+    "type": "TV",
+    "status": "UPCOMING",
+    "animeSeason": {
+      "season": "TBA",
+      "year": null
+    },
+    "synonyms": [
+      "That Person. Later on...",
+      "The One. Later On...",
+      "\u305d\u306e\u8005\u3002\u306e\u3061\u306b\u2026"
+    ]
   },
   {
     "sources": [
@@ -7343,33 +7937,14 @@
   },
   {
     "sources": [
-      "https://anidb.net/anime/20233",
-      "https://myanimelist.net/anime/64710",
-      "https://shikimori.io/animes/64710-taigu-shen-zun/watch",
-      "https://shikimori.one/animes/64710",
-      "https://www.iq.com/album/primeval-overlord-2026-1bo3wrlpnxt",
-      "https://www.world-art.ru/cinema/cinema.php?id=131540"
-    ],
-    "title": "Taigu Shen Zun",
-    "type": "TV",
-    "status": "ONGOING",
-    "animeSeason": {
-      "season": "TBA",
-      "year": null
-    },
-    "synonyms": [
-      "Primordial God"
-    ]
-  },
-  {
-    "sources": [
       "https://anilist.co/anime/220127",
       "https://en.wikipedia.org/wiki/Tamon's_B-Side#Anime",
       "https://ja.wikipedia.org/wiki/\u591a\u805e\u304f\u3093\u4eca\u3069\u3063\u3061!%3F#\u30c6\u30ec\u30d3\u30a2\u30cb\u30e1",
       "https://myanimelist.net/anime/65508",
       "https://shikimori.one/animes/65508",
       "https://tamon-anime.com",
-      "https://twitter.com/Tamon_anime"
+      "https://twitter.com/Tamon_anime",
+      "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=41215"
     ],
     "title": "Tamon-kun Ima Docchi!? 2nd Season",
     "type": "TV",
@@ -7484,6 +8059,25 @@
   },
   {
     "sources": [
+      "https://anilist.co/anime/220212",
+      "https://myanimelist.net/anime/65531",
+      "https://shikimori.one/animes/65531",
+      "https://www.bilibili.tv/en/media/2455519"
+    ],
+    "title": "Toutou Cang Bu Zhu",
+    "type": "TV",
+    "status": "UPCOMING",
+    "animeSeason": {
+      "season": "TBA",
+      "year": null
+    },
+    "synonyms": [
+      "My Secret Crush",
+      "\u5077\u5077\u85cf\u4e0d\u4f4f"
+    ]
+  },
+  {
+    "sources": [
       "https://anilist.co/anime/214582",
       "https://en.wikipedia.org/wiki/Tsuih%C5%8D_Sareta_Sh%C5%8Dnin_wa_Kin_no_Chikara_de_Sekai_o_Suk%C5%AB",
       "https://myanimelist.net/anime/64712",
@@ -7587,6 +8181,7 @@
       "https://nlmt-anime.com",
       "https://shikimori.one/animes/65214",
       "https://twitter.com/nlmt_anime",
+      "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=40689",
       "https://www.livechart.me/anime/13870"
     ],
     "title": "Untitled ANIPLEX Project",
@@ -7728,6 +8323,23 @@
   },
   {
     "sources": [
+      "https://myanimelist.net/anime/65522",
+      "https://shikimori.one/animes/65522"
+    ],
+    "title": "Wu Shan Wu Xing: Feng Jie Dazhan",
+    "type": "TV",
+    "status": "UPCOMING",
+    "animeSeason": {
+      "season": "TBA",
+      "year": null
+    },
+    "synonyms": [
+      "Fog Hill of Five Elements Final Chapter",
+      "Wu Shan Wu Xing: Zuizhong Pian"
+    ]
+  },
+  {
+    "sources": [
       "https://myanimelist.net/anime/64674",
       "https://shikimori.one/animes/64674",
       "https://www.world-art.ru/cinema/cinema.php?id=131492"
@@ -7740,6 +8352,27 @@
       "year": null
     },
     "synonyms": []
+  },
+  {
+    "sources": [
+      "https://anilist.co/anime/220180",
+      "https://myanimelist.net/anime/65519",
+      "https://shikimori.one/animes/65519",
+      "https://www.bilibili.tv/en/media/2456993"
+    ],
+    "title": "Xian Wang de Richang Shenghuo 6",
+    "type": "TV",
+    "status": "UPCOMING",
+    "animeSeason": {
+      "season": "TBA",
+      "year": null
+    },
+    "synonyms": [
+      "The Daily Life of the Immortal King 6th Season",
+      "The Daily Life of the Immortal King Season 6",
+      "Xian Wang de Richang Shenghuo 6th Season",
+      "\u4ed9\u738b\u7684\u65e5\u5e38\u751f\u6d3b \u7b2c\u516d\u5b63"
+    ]
   },
   {
     "sources": [
@@ -7876,6 +8509,7 @@
       "https://myanimelist.net/anime/65024",
       "https://shikimori.one/animes/65024",
       "https://twitter.com/tsugai_official",
+      "https://www.kinopoisk.ru/series/15306392",
       "https://www.livechart.me/anime/13809",
       "https://www.world-art.ru/animation/animation.php?id=13012",
       "https://yominotsugai.com"
@@ -7898,6 +8532,26 @@
       "\u9ec4\u6cc9\u306e\u30c4\u30ac\u30a4 \u7b2c2\u671f"
     ],
     "releaseDate": "2026-09-19T17:29:56.026001000Z"
+  },
+  {
+    "sources": [
+      "https://anilist.co/anime/220179",
+      "https://myanimelist.net/anime/65537",
+      "https://shikimori.one/animes/65537",
+      "https://www.bilibili.tv/en/media/2456943"
+    ],
+    "title": "You Shou Yan 7th Season",
+    "type": "TV",
+    "status": "UPCOMING",
+    "animeSeason": {
+      "season": "TBA",
+      "year": null
+    },
+    "synonyms": [
+      "Fabulous Beasts 7",
+      "Fabulous Beasts 7th Season",
+      "\u6709\u517d\u7109 \u7b2c\u4e03\u5b63"
+    ]
   },
   {
     "sources": [
